@@ -1806,3 +1806,42 @@ section { padding-block: var(--sp-20); }
 @media (max-width: 480px) {
   .article-cover { margin: -1.75rem -1.5rem 1.25rem; width: calc(100% + 3rem); }
 }
+
+/* ─── Réalisations ─────────────────────────────────────────── */
+.work { background: var(--paper); }
+.work-case {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 5vw, 4rem); align-items: center;
+  padding: clamp(1.5rem, 4vw, 3rem); margin-bottom: var(--sp-8);
+  background: var(--cream); border: 1px solid var(--grey-soft); border-radius: var(--radius-lg);
+}
+.work-case--alt .work-shots { order: 2; }
+.work-shots { display: flex; gap: 1rem; justify-content: center; }
+.work-phone { margin: 0; flex: 0 1 220px; text-align: center; }
+.work-phone img {
+  display: block; width: 100%; height: auto; border-radius: 22px;
+  border: 6px solid var(--navy-ink); box-shadow: var(--shadow-lg); background: var(--white);
+}
+.work-phone figcaption { margin-top: 0.75rem; font-size: var(--fs-xs); color: var(--grey); letter-spacing: 0.04em; }
+.work-tag {
+  font-size: var(--fs-xs); font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--terracotta-text); margin-bottom: 0.5rem;
+}
+.work-title { font-family: var(--font-display); font-size: var(--fs-xl); font-weight: 600; color: var(--navy); line-height: 1.25; margin-bottom: 0.75rem; }
+.work-desc { color: var(--ink); margin-bottom: 1.25rem; }
+.work-list { list-style: none; padding: 0; margin: 0 0 1.25rem; display: grid; gap: 0.5rem; }
+.work-list li { position: relative; padding-left: 1.5rem; color: var(--ink); font-size: var(--fs-sm); }
+.work-list li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--gold); }
+.work-meta { font-size: var(--fs-xs); color: var(--gold-text); font-weight: 500; letter-spacing: 0.04em; border-top: 1px solid var(--grey-light); padding-top: 0.9rem; }
+.work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8); }
+.work-card { padding: clamp(1.5rem, 3vw, 2.25rem); background: var(--cream); border: 1px solid var(--grey-soft); border-radius: var(--radius-lg); }
+.work-cta { margin-top: var(--sp-12); text-align: center; }
+@media (max-width: 860px) {
+  .work-case { grid-template-columns: 1fr; }
+  .work-case--alt .work-shots { order: 0; }
+  .work-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .work-shots { gap: 0.6rem; }
+  .work-phone img { border-width: 4px; border-radius: 16px; }
+}
