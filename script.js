@@ -119,13 +119,13 @@
     }, 2500);
   }
 
-  // ─── Formulaire contact ──────────────────────────────────
+  // ─── Formulaire contact → WhatsApp (ou e-mail) ───────────
   const form = document.getElementById('contact-form');
   if (!form) return;
 
   const feedback = form.querySelector('.form-feedback');
-  const submitBtn = form.querySelector('button[type="submit"]');
-  const FALLBACK_EMAIL = 'mistercamara27@gmail.com';
+  const WHATSAPP = '22383728139';
+  const EMAIL = 'mistercamara27@gmail.com';
 
   const showFeedback = (msg, type = 'success') => {
     if (!feedback) return;
@@ -134,93 +134,43 @@
     feedback.classList.add(type === 'success' ? 'is-success' : 'is-error');
   };
 
+  const readForm = () => Object.fromEntries(new FormData(form).entries());
+
   const validate = (data) => {
-    if (!data.name || data.name.trim().length < 2)
-      return 'Merci de renseigner votre nom.';
-    if (!data.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
-      return 'Merci de renseigner un email valide.';
-    if (!data.service)
-      return 'Merci de choisir un sujet.';
+    if (!data.name || data.name.trim().length < 2) return 'Merci de renseigner votre nom.';
+    if (!data.service) return 'Merci de choisir un sujet.';
     if (!data.message || data.message.trim().length < 10)
-      return 'Merci de détailler un peu votre demande (10 caractères minimum).';
+      return 'Merci de détailler un peu votre besoin (10 caractères minimum).';
     return null;
   };
 
-  const resetButton = () => {
-    submitBtn.disabled = false;
-    submitBtn.innerHTML =
-      'Envoyer le message <span class="btn-arrow" aria-hidden="true">→</span>';
-  };
+  const composeText = (data) =>
+    `Bonjour SIBYX,\n\n` +
+    `Je m'appelle ${data.name.trim()}` +
+    (data.organization && data.organization.trim() ? ` (${data.organization.trim()})` : '') + `.\n` +
+    `Sujet : ${data.service}\n\n` +
+    `${data.message.trim()}`;
 
-  const openMailto = (data) => {
-    const subject = encodeURIComponent(`[SIBYX] Demande — ${data.service}`);
-    const body = encodeURIComponent(
-      `Nom : ${data.name}\n` +
-      `Email : ${data.email}\n` +
-      `Entreprise : ${data.organization || '—'}\n` +
-      `Sujet : ${data.service}\n\n` +
-      `Message :\n${data.message}\n`
-    );
-    window.location.href = `mailto:${FALLBACK_EMAIL}?subject=${subject}&body=${body}`;
-  };
-
-  form.addEventListener('submit', async (e) => {
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
-
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = readForm();
     const error = validate(data);
-
-    if (error) {
-      showFeedback(error, 'error');
-      return;
-    }
-
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Envoi…';
-
-    const action = form.getAttribute('action') || '';
-    // Si l'action Formspree n'est pas encore configurée (placeholder),
-    // on bascule directement sur mailto.
-    if (!action || action.includes('VOTRE_ID_FORMSPREE')) {
-      openMailto(data);
-      showFeedback(
-        'Votre client de messagerie s’ouvre. Si rien ne se passe, écrivez-nous directement à ' + FALLBACK_EMAIL + '.',
-        'success'
-      );
-      resetButton();
-      return;
-    }
-
-    // Envoi normal vers Formspree
-    try {
-      const response = await fetch(action, {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: new FormData(form),
-      });
-
-      if (response.ok) {
-        showFeedback(
-          'Merci, votre message est bien parti. Nous revenons vers vous sous 48 h ouvrées.',
-          'success'
-        );
-        form.reset();
-      } else {
-        // Réponse non-ok : on tente le mailto en dernier recours
-        openMailto(data);
-        showFeedback(
-          'L’envoi a rencontré un souci. Votre client de messagerie va s’ouvrir comme alternative.',
-          'error'
-        );
-      }
-    } catch (err) {
-      openMailto(data);
-      showFeedback(
-        'Connexion impossible. Votre client de messagerie va s’ouvrir comme alternative.',
-        'error'
-      );
-    } finally {
-      resetButton();
-    }
+    if (error) { showFeedback(error, 'error'); return; }
+    const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(composeText(data))}`;
+    window.open(url, '_blank', 'noopener');
+    showFeedback('WhatsApp s’ouvre avec votre message. Il ne reste plus qu’à appuyer sur « Envoyer ».', 'success');
   });
+
+  const mailLink = document.getElementById('form-mail');
+  if (mailLink) {
+    mailLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      const data = readForm();
+      const error = validate(data);
+      if (error) { showFeedback(error, 'error'); return; }
+      const subject = encodeURIComponent(`[SIBYX] ${data.service}`);
+      window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${encodeURIComponent(composeText(data))}`;
+      showFeedback('Votre messagerie s’ouvre avec le message prêt à envoyer.', 'success');
+    });
+  }
 })();

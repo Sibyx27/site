@@ -1,15 +1,19 @@
 # SIBYX — Intelligence Digitale
 
-> SIBYX est une agence de conseil basée à Bamako (Mali) en communication, marketing digital et intelligence artificielle. Elle accompagne les entreprises et les commerçants : stratégie de communication, réseaux sociaux, référencement Google (SEO) et dans les réponses des IA (GEO), publicité en ligne, outils de gestion sur mesure, déploiement et formation à l'IA.
+> SIBYX est un cabinet de conseil basé à Bamako (Mali), en transformation digitale, communication et intelligence artificielle. Il accompagne les entreprises du Mali et d'Afrique de l'Ouest selon quatre pôles : Stratégie & Branding, Marketing & Communication digitale, Intelligence artificielle & Automatisation, Transformation digitale & Conseil. Fondateur : Aboubacar Camara.
 
 Contact : WhatsApp +223 83 72 81 39 · mistercamara27@gmail.com · https://sibyxdigital.com/#contact
-Langue : français. Zone : Bamako et tout le Mali, missions à distance possibles.
+Adresse : Route de l'aéroport, Kalaban Coura, Bamako. Horaires : du lundi au samedi, 8h-18h.
+Langue : français. Zone : Bamako, Mali et Afrique de l'Ouest, missions à distance possibles.
 
-## Services
-- [Communication](https://sibyxdigital.com/#services) : stratégie de communication, positionnement et image de marque, création de contenus, community management.
-- [Marketing digital](https://sibyxdigital.com/#services) : SEO, GEO, Google Ads, publicité sur les réseaux sociaux (dont TikTok), analytics.
-- [Intelligence artificielle et automatisation](https://sibyxdigital.com/#intelligence-artificielle) : audit des usages IA, assistants IA, automatisation des tâches, formation des équipes.
-- Outils de gestion pour commerçants : caisse, fichier clients, fidélité, rendez-vous, utilisables sur téléphone et sans connexion.
+## Pôles d'expertise
+- [Stratégie & Branding](https://sibyxdigital.com/#strategie-branding) : positionnement, identité de marque, réputation, gestion de crise, communication stratégique.
+- [Marketing & Communication digitale](https://sibyxdigital.com/#marketing-digital) : stratégie de contenu, réseaux sociaux (Facebook, TikTok, Instagram), visibilité Google (fiche d'établissement, SEO, GEO), publicité payante, WhatsApp Business.
+- [Intelligence artificielle & Automatisation](https://sibyxdigital.com/#ia-automatisation) : audit des usages, assistants et agents IA, automatisation (n8n, Make), formation des équipes.
+- [Transformation digitale & Conseil](https://sibyxdigital.com/#transformation-digitale) : diagnostic des processus, outils de gestion sur mesure (caisse, clients, fidélité), CRM, accompagnement au changement.
+
+## Approche
+Comprendre les enjeux (échange de cadrage de 30 minutes offert), identifier les opportunités prioritaires, concevoir et déployer les solutions, mesurer les résultats et accompagner dans la durée.
 
 ## Réalisations
 - [YP Barber, Bamako](https://sibyxdigital.com/#realisations) : application de gestion du salon et page de tarifs accessible par QR code.
