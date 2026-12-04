@@ -2007,3 +2007,4 @@ section { padding-block: var(--sp-20); }
 @media (max-width: 960px) { .photo-frame::before { inset: 12px -10px -12px 10px; } }
 @media (max-width: 480px) { .pole-photo { margin: -2rem -1.5rem 1.5rem; } }
 @media (hover: none) { .pole:hover .pole-photo img { transform: none; } }
+.ai-block--text { grid-template-columns: 1fr !important; max-width: 760px; }
