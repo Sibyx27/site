@@ -2008,3 +2008,9 @@ section { padding-block: var(--sp-20); }
 @media (max-width: 480px) { .pole-photo { margin: -2rem -1.5rem 1.5rem; } }
 @media (hover: none) { .pole:hover .pole-photo img { transform: none; } }
 .ai-block--text { grid-template-columns: 1fr !important; max-width: 760px; }
+
+/* ── Pages services (déc. 2026) ── */
+.service-lead { font-size: 1.15rem; line-height: 1.65; }
+.pole-more { font-size: 0.92rem; margin: 0.75rem 0 0.5rem; }
+.pole-more a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.services-all { text-align: center; margin-top: 2.5rem; }

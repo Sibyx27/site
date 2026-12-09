@@ -12,6 +12,13 @@ Langue : français. Zone : Bamako, Mali et Afrique de l'Ouest, missions à dista
 - [Intelligence artificielle & Automatisation](https://sibyxdigital.com/#ia-automatisation) : audit des usages, assistants et agents IA, automatisation (n8n, Make), formation des équipes.
 - [Transformation digitale & Conseil](https://sibyxdigital.com/#transformation-digitale) : diagnostic des processus, outils de gestion sur mesure (caisse, clients, fidélité), CRM, accompagnement au changement.
 
+## Pages services
+- [Référencement Google et IA à Bamako (SEO & GEO)](https://sibyxdigital.com/services/seo-geo-bamako.html) : fiche Google, SEO du site, visibilité dans ChatGPT et Perplexity.
+- [Réseaux sociaux et TikTok à Bamako](https://sibyxdigital.com/services/reseaux-sociaux-tiktok-bamako.html) : stratégie de contenu, publicité, WhatsApp Business.
+- [Formation IA et automatisation au Mali](https://sibyxdigital.com/services/formation-ia-entreprise-mali.html) : formation des équipes, assistants IA, n8n et Make.
+- [Applications de gestion pour commerces](https://sibyxdigital.com/services/application-gestion-commerce-bamako.html) : caisse, clients, fidélité, Orange Money et Wave, hors connexion.
+- [Branding et réputation](https://sibyxdigital.com/services/branding-reputation-bamako.html) : identité de marque, avis clients, gestion de bad buzz.
+
 ## Approche
 Comprendre les enjeux (échange de cadrage de 30 minutes offert), identifier les opportunités prioritaires, concevoir et déployer les solutions, mesurer les résultats et accompagner dans la durée.
 
@@ -27,5 +34,6 @@ Comprendre les enjeux (échange de cadrage de 30 minutes offert), identifier les
 
 ## Pages utiles
 - [Accueil](https://sibyxdigital.com/)
+- [Tous les services](https://sibyxdigital.com/services/)
 - [Tous les articles](https://sibyxdigital.com/articles/)
 - [Mentions légales](https://sibyxdigital.com/mentions-legales.html)
