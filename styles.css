@@ -1261,6 +1261,7 @@ section { padding-block: var(--sp-20); }
 }
 
 .legal-body section {
+  padding-block: 0;
   margin-bottom: 3rem;
 }
 
