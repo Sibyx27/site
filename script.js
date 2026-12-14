@@ -125,7 +125,7 @@
 
   const feedback = form.querySelector('.form-feedback');
   const WHATSAPP = '22383728139';
-  const EMAIL = 'mistercamara27@gmail.com';
+  const EMAIL = 'contact@sibyxdigital.com';
 
   const showFeedback = (msg, type = 'success') => {
     if (!feedback) return;
