@@ -1,0 +1,38 @@
+{
+ "id": "boli-bamako",
+ "name": "Boli Bamako",
+ "short_name": "Boli Bamako",
+ "description": "Le jeu de course dans les rues de Bamako",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "portrait",
+ "background_color": "#1d1420",
+ "theme_color": "#4a5f92",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "./icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "./icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "./icone-pleine.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
