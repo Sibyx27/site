@@ -374,7 +374,7 @@ function passage(n){for(const v of VOL)scene.remove(v.o);VOL.length=0;const s=R(
  if(n==='jet')[[0,0],[-1,1],[1,1]].forEach(([a,b])=>add('jet',[a*11+1,17+b*.5,14+b*9],[0,1.6,-62],[.03,0,a*-.05],1.05,a+1));
  else if(n==='helico')[0,1].forEach(i=>add('helico',[-s*(34+i*17),17.6+i*3.2,-47-i*11],[s*13.5,0,-3.5],[-.09,-s*1.28,0],1));
  else add('drone',[-s*30,18.5,-42],[s*8.5,0,-1.5],[0,-s*1.32,s*.3],1.55);
- bruitVol(n);if(G.etat==='jeu'){annonce({jet:'Les avions des FAMa !',helico:'Les hélicos des FAMa !',drone:'Un drone des FAMa veille'}[n]);$('ann').style.top='29%'}}
+ bruitVol(n)}
 const ORDRE=['jet','helico','drone'];
 function vols(dt){if(!PM.a)return;const jeu=G.etat==='jeu',menu=G.etat==='menu';if(jeu||menu){volT+=dt;const seuil=menu?(volN?13:3.5):0;if(menu&&!VOL.length&&volT>seuil){volT=0;passage(volN++%2?'helico':'jet')}
   if(jeu&&!VOL.length&&G.dist>(G.vol??140)&&!blocs.some(b=>b.li&&b.d>G.dist-4&&b.d<G.dist+78)){G.vol=G.dist+R(110,180);passage(ORDRE[(G.nv=(G.nv??-1)+1)%3])}}
