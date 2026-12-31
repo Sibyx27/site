@@ -21,7 +21,7 @@ const TAILLE={hospi:8.2,tour:23,sogolon:11,indep:17,pyramide:14,mosquee:11,gare:
 const SALQ=[{2:'balila'},{6:'balila'},{},{6:'balila'},{6:'balila'},{6:'balila'},{5:'balila'},{2:'balila'}];
 /* chaque partie commence dans un autre quartier */
 const SUITE={0:3,3:1,1:6,6:4,4:7,7:5,5:0};
-const BABER=null;
+const BABER="Baber";
 /* a haut du ciel, b horizon, t teinte des photos, h/d lumières, n nuages, l lampes */
 const CIELS=[
  {a:'#4a5f92',b:'#f0ae7e',t:'#ecc3a6',g:'#a8694a',s:'#ffc08c',h:1.6,d:1.7,n:.7,l:.8},
